@@ -125,6 +125,8 @@ const ICONS={
 };
 const $=(s)=>document.querySelector(s);
 const esc=(s)=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Texto entre asteriscos (*E. coli*) se muestra en cursiva.
+const fmt=(s)=>esc(s).replace(/\*([^*]+)\*/g,'<em>$1</em>');
 const svg=(k)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(ICONS[k]||ICONS.chart)+'</svg>';
 const ext='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
 
@@ -147,7 +149,7 @@ function render(){
     $('#counter').textContent='';return;
   }
   const q=$('#q').value.trim().toLowerCase();
-  const lista=items.filter(it=>!q||(it.titulo+' '+it.descripcion).toLowerCase().includes(q));
+  const lista=items.filter(it=>!q||(it.titulo+' '+it.descripcion).replace(/\*/g,'').toLowerCase().includes(q));
   lista.forEach(it=>{
     const n=items.indexOf(it)+1;
     const el=document.createElement(it.enlace?'a':'div');
@@ -156,7 +158,7 @@ function render(){
     if(it.enlace){el.href=it.enlace;el.target='_blank';el.rel='noopener noreferrer';el.style.textDecoration='none';}
     el.innerHTML='<span class="num">'+String(n).padStart(2,'0')+'</span>'+
       '<div class="icon">'+svg(it.icono)+'</div>'+
-      '<h3>'+esc(it.titulo)+'</h3><p class="desc">'+esc(it.descripcion)+'</p>'+
+      '<h3>'+fmt(it.titulo)+'</h3><p class="desc">'+fmt(it.descripcion)+'</p>'+
       '<div class="foot">'+(it.enlace
         ?'<span class="pill ok">Disponible</span><span class="go">Abrir '+ext+'</span>'
         :'<span class="pill pronto">Próximamente</span>')+'</div>';

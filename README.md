@@ -51,6 +51,9 @@ Si la página muestra «No se pudo leer la lista de tableros», se borró una
 coma, comilla o llave en `tableros.js`. En la pestaña **History** del archivo
 se puede ver la versión anterior y copiarla de nuevo.
 
+Para poner una palabra en cursiva en el título o la descripción, escríbala
+entre asteriscos: `*E. coli*`.
+
 Para agregar un tablero nuevo, copie un bloque completo `{ ... },` y cambie sus
 datos. Para quitarlo, borre su bloque completo.
 

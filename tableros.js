@@ -14,7 +14,7 @@ window.TABLEROS = [
     descripcion: "Modelo de evaluación de riesgo para influenza altamente patógena.",
     icono: "flu",
     color: "#DE1D12",
-    enlace: ""
+    enlace: "https://huggingface.co/spaces/onorena/avian-influenza-health-risk-assessment-dashboard"
   },
   {
     titulo: "Fiebre amarilla",
@@ -28,7 +28,7 @@ window.TABLEROS = [
     descripcion: "Notificación de casos sospechosos y riesgo de importación de sarampión.",
     icono: "virus",
     color: "#00488B",
-    enlace: ""
+    enlace: "https://01a29a92-2583-5cd1-99cc-c6fbc9efb508.share.connect.posit.cloud/"
   },
   {
     titulo: "Riesgo químico – agua para consumo humano",

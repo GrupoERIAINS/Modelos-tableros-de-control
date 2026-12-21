@@ -1,0 +1,47 @@
+// Lista de tableros del portal.
+//
+// Para publicar un tablero, pegue su dirección entre las comillas de "enlace"
+// (debe empezar por https://). Si "enlace" queda vacío, la tarjeta aparece
+// como "Próximamente".
+//
+// Conserve las comillas, las comas al final de cada línea y las llaves { }.
+// Íconos disponibles: flu, mosquito, virus, flask, drop, microbe, chart, map,
+// shield, people.
+
+window.TABLEROS = [
+  {
+    titulo: "Influenza altamente patógena",
+    descripcion: "Modelo de evaluación de riesgo para influenza altamente patógena.",
+    icono: "flu",
+    color: "#DE1D12",
+    enlace: ""
+  },
+  {
+    titulo: "Fiebre amarilla",
+    descripcion: "Tablero de control y modelo de riesgo para fiebre amarilla.",
+    icono: "mosquito",
+    color: "#E39B00",
+    enlace: ""
+  },
+  {
+    titulo: "Sarampión",
+    descripcion: "Notificación de casos sospechosos y riesgo de importación de sarampión.",
+    icono: "virus",
+    color: "#00488B",
+    enlace: ""
+  },
+  {
+    titulo: "Riesgo químico – agua para consumo humano",
+    descripcion: "Modelo de riesgo químico en agua para consumo humano.",
+    icono: "flask",
+    color: "#72685B",
+    enlace: ""
+  },
+  {
+    titulo: "Riesgo microbiológico – agua para consumo humano (E. coli)",
+    descripcion: "Modelo de riesgo microbiológico por E. coli en agua para consumo humano.",
+    icono: "microbe",
+    color: "#127D96",
+    enlace: ""
+  }
+];

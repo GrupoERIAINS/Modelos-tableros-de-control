@@ -4,6 +4,8 @@
 // (debe empezar por https://). Si "enlace" queda vacío, la tarjeta aparece
 // como "Próximamente".
 //
+// Para poner una palabra en cursiva, escríbala entre asteriscos: *E. coli*.
+//
 // Conserve las comillas, las comas al final de cada línea y las llaves { }.
 // Íconos disponibles: flu, mosquito, virus, flask, drop, microbe, chart, map,
 // shield, people.
@@ -25,7 +27,7 @@ window.TABLEROS = [
   },
   {
     titulo: "Sarampión",
-    descripcion: "Notificación de casos sospechosos y riesgo de importación de sarampión.",
+    descripcion: "Modelo de notificación de casos sospechosos y riesgo de importación.",
     icono: "virus",
     color: "#00488B",
     enlace: "https://grupoeriains-vigilancia-de-sarampion-colombia.share.connect.posit.cloud/"
@@ -38,8 +40,8 @@ window.TABLEROS = [
     enlace: ""
   },
   {
-    titulo: "Riesgo microbiológico – agua para consumo humano (E. coli)",
-    descripcion: "Modelo de riesgo microbiológico por E. coli en agua para consumo humano.",
+    titulo: "Riesgo microbiológico – agua para consumo humano (*E. coli*)",
+    descripcion: "Modelo de riesgo microbiológico por *E. coli* en agua para consumo humano.",
     icono: "microbe",
     color: "#127D96",
     enlace: ""

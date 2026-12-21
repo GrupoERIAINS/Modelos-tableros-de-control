@@ -28,7 +28,7 @@ window.TABLEROS = [
     descripcion: "Notificación de casos sospechosos y riesgo de importación de sarampión.",
     icono: "virus",
     color: "#00488B",
-    enlace: "https://01a29a92-2583-5cd1-99cc-c6fbc9efb508.share.connect.posit.cloud/"
+    enlace: "https://grupoeriains-vigilancia-de-sarampion-colombia.share.connect.posit.cloud/"
   },
   {
     titulo: "Riesgo químico – agua para consumo humano",

@@ -44,6 +44,6 @@ window.TABLEROS = [
     descripcion: "Modelo de riesgo microbiológico por *E. coli* en agua para consumo humano.",
     icono: "microbe",
     color: "#127D96",
-    enlace: ""
+    enlace: "https://grupoeriains-modelo-riesgo-e--coli-o157-h7-en-agua-colombia.share.connect.posit.cloud/"
   }
 ];

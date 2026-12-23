@@ -37,7 +37,7 @@ window.TABLEROS = [
     descripcion: "Modelo de riesgo químico en agua para consumo humano.",
     icono: "flask",
     color: "#72685B",
-    enlace: ""
+    enlace: "https://app.powerbi.com/groups/me/reports/3e8ac12c-ed5f-4510-ae0a-de087a29f2cb/7759d6967c705a408962?experience=power-bi"
   },
   {
     titulo: "Riesgo microbiológico – agua para consumo humano (*E. coli*)",

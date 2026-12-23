@@ -23,7 +23,7 @@ window.TABLEROS = [
     descripcion: "Tablero de control y modelo de riesgo para fiebre amarilla.",
     icono: "mosquito",
     color: "#E39B00",
-    enlace: "https://grupoeriains.github.io/Modelos-tableros-de-control/tableros/tablero-resultados-FA.html"
+    enlace: "https://grupoeriains.github.io/Tablero-FA/tablero-resultados-FA.html"
   },
   {
     titulo: "Sarampión",

@@ -1,1 +1,0 @@
-Tablero-rutas-fiebre-amarilla
